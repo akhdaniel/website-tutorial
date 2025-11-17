@@ -1,0 +1,11 @@
+<odoo>
+    <data>
+      <template id="hello_page" name="Hello Page">
+          <t t-call="website.layout">
+              <div class="container">
+                  <h1>Hello from custom website module!</h1>
+              </div>
+          </t>
+      </template>
+    </data>
+</odoo>

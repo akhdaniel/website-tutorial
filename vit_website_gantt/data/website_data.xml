@@ -1,0 +1,19 @@
+<odoo>
+<data>
+    <record id="task1" model="website.task">
+        <field name="name">Task 1</field>
+        <field name="start_date">2025-01-01</field>
+        <field name="duration">40</field>
+    </record>
+    <record id="task2" model="website.task">
+        <field name="name">Task 2</field>
+        <field name="start_date">2025-01-20</field>
+        <field name="duration">50</field>
+    </record>
+    <record id="task3" model="website.task">
+        <field name="name">Task 3</field>
+        <field name="start_date">2025-01-25</field>
+        <field name="duration">30</field>
+    </record>
+</data>
+</odoo>

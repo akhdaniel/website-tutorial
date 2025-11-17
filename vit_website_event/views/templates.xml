@@ -1,0 +1,17 @@
+<odoo>
+    <data>
+      <template id="event_page" name="Event Page">
+          <t t-call="website.layout">
+            <div class="container">
+                <h2>Acara Terbaru</h2>
+                <t t-foreach="events" t-as="event">
+                    <div class="event">
+                        <h3><t t-esc="event.name"/></h3>
+                        <p><t t-esc="event.date_begin"/></p>
+                    </div>
+                </t>
+            </div>
+          </t>
+      </template>
+    </data>
+</odoo>

@@ -1,0 +1,10 @@
+<odoo>
+  <template id="gantt_template" name="Gantt Chart Page" >
+    <t t-call="website.layout">
+      <div class="container mt-5">
+        <h2>Gantt Chart Tugas</h2>
+        <div id="gantt_here" style="width:100%; height:500px;"></div>
+      </div>
+    </t>
+  </template>
+</odoo>

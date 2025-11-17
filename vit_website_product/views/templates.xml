@@ -1,0 +1,39 @@
+<odoo>
+    <data>
+
+        <template id="product_card">
+            <div class="card">
+                <h3><t t-esc="product.name"/></h3>
+                <p><t t-esc="product.list_price"/></p>
+
+                <t t-if="product.list_price > 100">
+                    <span>Produk Premium</span>
+                </t>
+                <t t-else="">
+                    <span>Produk Reguler</span>
+                </t>
+
+            </div>
+        </template>    
+
+
+        <template id="product_page" name="Product Page">
+            <t t-call="website.layout">
+
+                <t t-set="title">Judul Halaman Saya</t>            
+                <meta name="description" content="Deskripsi SEO untuk halaman ini"/>                
+
+                <t t-foreach="products" t-as="product">
+                    <!-- <p><t t-esc="product.name"/> - <t t-esc="product.list_price"/></p> -->
+
+                    <t t-call="vit_website_product.product_card">
+                        <t t-set="product" t-value="product"/>
+                        <t t-log="product"/>
+                    </t>     
+
+                </t>
+            </t>
+        </template>
+
+    </data>
+</odoo>

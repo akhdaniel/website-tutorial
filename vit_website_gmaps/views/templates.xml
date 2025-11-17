@@ -1,0 +1,19 @@
+<odoo>
+    <template id="maps_template" name="Google Maps Page">
+        <t t-call="website.layout">
+            <div class="container my-5">
+                <h2>Lokasi Partner di Google Maps</h2>
+                <div id="map" style="height: 500px; width: 100%;"></div>
+            </div>
+
+            <!-- Load Google Maps JS API -->
+            <script async="1"
+                src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA7DYqmlek0NyX99aL0ioqRihnrU3GNqy4&amp;callback=initMap">
+            </script>
+
+            <script src="/vit_website_gmaps/static/src/js/maps_init.js"></script>
+           
+        </t>
+    </template>
+</odoo>
+    

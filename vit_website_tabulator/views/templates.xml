@@ -1,0 +1,11 @@
+<odoo>
+
+    <template id="tabulator_template" name="Tabulator Grid Page">
+        <t t-call="website.layout">
+            <div class="container mt-5">
+                <h2>Daftar Partner (Tabulator)</h2>
+                <div id="partner-grid"></div>
+            </div>
+        </t>
+    </template>
+</odoo>

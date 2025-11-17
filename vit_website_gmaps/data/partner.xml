@@ -1,0 +1,14 @@
+<odoo>
+<data>
+    <record id="partner1" model="res.partner">
+        <field name="name">Partner 1</field>
+        <field name="partner_latitude">-6.12</field>
+        <field name="partner_longitude">106.2</field>
+    </record>
+    <record id="partner2" model="res.partner">
+        <field name="name">Partner 2</field>
+        <field name="partner_latitude">-6.32</field>
+        <field name="partner_longitude">107.2</field>
+    </record>
+</data>
+</odoo>
